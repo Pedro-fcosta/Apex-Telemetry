@@ -10,6 +10,10 @@ The long-term goal is to build a virtual race engineer capable of comparing laps
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4)
 ![Status](https://img.shields.io/badge/Status-Experimental-orange)
 
+## Public repository status
+
+> **Documentation only:** the current public repository contains this README, not the application source, dependency manifest or verification record. The feature and validation descriptions below refer to the documented prototype, not code available to clone and execute here. Installation instructions are a reference for a future source release.
+
 ## Features
 
 | Capability | Status |
@@ -38,7 +42,7 @@ flowchart LR
 
 ApexTelemetry is a passive external application. It does not inject code, read game memory, modify the Roblox client or automate gameplay. It samples only configured driving keys and lap controls while the Roblox window is in the foreground and recording is active. Screen captures are processed in memory; the prototype does not save them to disk.
 
-## Getting started
+## Planned public setup (source release pending)
 
 ### Requirements
 
@@ -126,7 +130,7 @@ Planned extensions include signal filtering, computer vision-based track recogni
 
 ## Validation and limitations
 
-The initial OCR prototype was checked against two 1920×1080 Formula Legacy screenshots. Basic reports were generated using synthetic session data. This does not establish general OCR accuracy or validate live capture in a real game session. Missing or invalid readings are stored as empty fields rather than fabricated values. See `TESTS.md` for the initial verification record.
+The initial OCR prototype was checked against two 1920×1080 Formula Legacy screenshots. Basic reports were generated using synthetic session data. This does not establish general OCR accuracy or validate live capture in a real game session. Missing or invalid readings are stored as empty fields rather than fabricated values. The verification record and source code have not yet been published in this repository.
 
 ## Disclaimer
 
